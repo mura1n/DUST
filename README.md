@@ -1,5 +1,7 @@
 This is code and regeneration dataset for paper "One World, Dual Timeline: Decoupled Spatio-Temporal Gaussian Scene Graphs for 4D Cooperative Driving Reconstruction"
 
+## Note：If you encounter missing data when loading data from Google Drive during reproduction, this is expected and nothing to worry about. I am fixing bugs and data missing issues from earlier code versions. Please wait patiently for the updated repository release. Thank you very much!
+
 # Run DUST code
 
 ## Installation
